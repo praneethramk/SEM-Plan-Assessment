@@ -1,0 +1,30 @@
+brand_url: "https://www.cricbuzz.com/"
+competitor_url: "https://www.espncricinfo.com/"
+
+service_locations:
+  - Mumbai
+  - Bengaluru
+  - Delhi
+
+budgets:
+  shopping: 500
+  search: 300
+  pmax: 200
+
+conversion_rate: 0.02
+shopping_items_count: 10
+target_cpa: 50
+
+seed_keywords:
+  brand:
+    - live cricket scores cricbuzz
+    - cricbuzz match schedule
+    - cricbuzz live commentary
+    - cricbuzz cricket news
+    - cricbuzz IPL updates
+  competitor:
+    - espncricinfo live scores
+    - espncricinfo match schedule
+    - espncricinfo live commentary
+    - espncricinfo cricket news
+    - espncricinfo IPL updates

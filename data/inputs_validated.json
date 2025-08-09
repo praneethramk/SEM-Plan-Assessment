@@ -1,0 +1,17 @@
+{
+  "brand_url": "brand_url",
+  "competitor_url": "competitor_url",
+  "service_locations": [
+    "service_locations",
+    "service_locations",
+    "service_locations"
+  ],
+  "budgets": {
+    "shopping": 500,
+    "search": 300,
+    "pmax": 200
+  },
+  "conversion_rate": 0.02,
+  "shopping_items_count": 10,
+  "target_cpa": 50
+}
